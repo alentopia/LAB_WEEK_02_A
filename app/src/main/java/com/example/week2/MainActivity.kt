@@ -38,4 +38,8 @@ class MainActivity : AppCompatActivity() {
         super.onStop()
         Log.d(TAG, "onStop")
     }
+    override fun onDestroy() {
+        super.onDestroy()
+        Log.d(TAG, "onDestroy")
+    }
 }
